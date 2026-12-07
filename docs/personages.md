@@ -2,10 +2,10 @@
 
 De belangrijkste personages uit dit universum.
 
-Vervang de drie regels met `VUL AAN` door echte personages, en vul de tabel verder aan tot ze er **minstens vijf** bevat.
-
-| Naam | Rol | Eerste verschijning |
+| Naam | Rol | Wanneer komt het personage in het spel? |
 |---|---|---|
-| VUL AAN | VUL AAN | VUL AAN |
-| VUL AAN | VUL AAN | VUL AAN |
-| VUL AAN | VUL AAN | VUL AAN |
+| Sora | Hoofdpersonage en Keyblade-gebruiker | Vanaf het begin van het spel |
+| Riku | Vriend en rivaal van Sora | Vanaf het begin van het spel |
+| Kairi | Vriendin van Sora en Prinses van Hart | Vanaf het begin van het spel |
+| Donald Duck | Hofmagiër van Disney Castle | Vroeg in het spel |
+| Goofy | Koninklijke ridder en reisgenoot van Sora | Vroeg in het spel |
