@@ -2,16 +2,14 @@
 
 De plaatsen waar dit universum zich afspeelt.
 
-Vervang de voorbeelden hieronder door **minstens drie** locaties uit je eigen universum, elk met een korte beschrijving van twee tot vier zinnen.
+## Destiny Islands
 
-## VUL AAN
+Destiny Islands is de thuiswereld van Sora, Riku en Kairi. Het is een rustige eilandengroep waar hun avontuur begint. Deze locatie is belangrijk omdat hier de vriendschap tussen de hoofdpersonages wordt opgebouwd.
 
-VUL AAN: waar ligt deze plek, wie komt er, en waarom is ze belangrijk voor het verhaal?
+## Twilight Town
 
-## VUL AAN
+Twilight Town is een stad waar de zonsondergang bijna altijd zichtbaar is. Hier ontmoet de speler verschillende belangrijke personages en ontdekt hij meer over het verhaal. De stad vormt een belangrijke verbinding tussen verschillende werelden.
 
-VUL AAN
+## The World That Never Was
 
-## VUL AAN
-
-VUL AAN
+The World That Never Was is het hoofdkwartier van Organization XIII. Deze donkere wereld speelt een grote rol aan het einde van het verhaal. Veel belangrijke gevechten en gebeurtenissen vinden hier plaats.
