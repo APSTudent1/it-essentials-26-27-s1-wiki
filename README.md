@@ -1,10 +1,11 @@
-# Horloge Wiki
+# Kingdom Hearts Wiki
 
-Welkom op deze wiki over horloges.
+Welkom op deze wiki over Kingdom Hearts.
 
-Horloges worden gebruikt om de tijd weer te geven en bestaan in veel verschillende stijlen.
-Sommige horloges zijn gemaakt voor dagelijks gebruik, terwijl andere speciaal ontworpen zijn voor sport, duiken of luxe.
-Bekende merken zijn Rolex, Omega, Seiko, Casio en Tissot.
-Mechanische horloges werken met tandwielen en veren, terwijl quartzhorloges een batterij gebruiken.
-Horloges zijn niet alleen handig om de tijd af te lezen, maar worden ook vaak gedragen als modeaccessoire.
-Op deze wiki vind je informatie over bekende horlogemerken en belangrijke locaties uit de horlogewereld.
+Kingdom Hearts is een populaire actie-RPG die werd ontwikkeld door Square Enix in samenwerking met Disney.
+De spellen volgen Sora, een jonge held die samen met Donald Duck en Goofy verschillende werelden bezoekt.
+Tijdens zijn reis vecht hij tegen de Heartless, vijanden die uit duisternis zijn ontstaan.
+Het verhaal draait om vriendschap, licht en duisternis.
+In de reeks komen personages uit zowel Disney-films als Final Fantasy voor.
+Kingdom Hearts staat bekend om zijn unieke verhaal en grote verzameling werelden om te ontdekken.
+Op deze wiki vind je informatie over belangrijke personages en locaties uit het Kingdom Hearts-universum.
